@@ -1,0 +1,56 @@
+{
+  "name": "@gmvdotdev/theme-engine",
+  "version": "0.1.0",
+  "description": "Zero-dependency universal ESM OKLab/OKLCH perceptual color ramp generator, WCAG contrast resolver, and CSS variable theme engine for e-commerce & design systems.",
+  "type": "module",
+  "license": "MIT",
+  "main": "./index.mjs",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.mjs"
+    }
+  },
+  "files": [
+    "index.mjs",
+    "index.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "check": "node --check index.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gmvdotdev/theme-engine.git"
+  },
+  "homepage": "https://gmv.dev/skills",
+  "bugs": {
+    "url": "https://github.com/gmvdotdev/theme-engine/issues"
+  },
+  "keywords": [
+    "oklab",
+    "oklch",
+    "color",
+    "color-palette",
+    "color-ramp",
+    "wcag",
+    "contrast",
+    "accessibility",
+    "css-variables",
+    "design-tokens",
+    "design-systems",
+    "theming",
+    "ecommerce",
+    "esm"
+  ]
+}
